@@ -1,0 +1,98 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "c36b3ceb-ecfa-459a-b31c-2e7eb0f1d727")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 25.4 41.91)
+		(size 90.17 62.23)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 19 0 1.0000)
+		)
+		(uuid "1b17635d-3f36-437d-a574-1ac693277580")
+		(property "Sheetname" "Utility"
+			(at 25.4 41.1984 0)
+			(effects
+				(font
+					(size 5.27 5.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 25.4 104.7246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RS485_Gateway_Dev3"
+				(path "/c36b3ceb-ecfa-459a-b31c-2e7eb0f1d727"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 116.84 41.91)
+		(size 99.06 62.23)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 62 255 12 1.0000)
+		)
+		(uuid "e6e9eae6-9b45-4d9e-baf6-3e35c6bbaf7e")
+		(property "Sheetname" "Power"
+			(at 116.84 39.3334 0)
+			(effects
+				(font
+					(size 5 5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 116.84 104.7246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RS485_Gateway_Dev3"
+				(path "/c36b3ceb-ecfa-459a-b31c-2e7eb0f1d727"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

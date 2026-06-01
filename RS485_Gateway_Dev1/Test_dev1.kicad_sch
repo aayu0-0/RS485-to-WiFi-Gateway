@@ -1,0 +1,56 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "859665d1-c594-4595-9a20-76ec6fa5a181")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 20.32 33.02)
+		(size 90.17 62.23)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 19 0 1.0000)
+		)
+		(uuid "f73fa85d-015a-4b1e-9f07-3046678dd60e")
+		(property "Sheetname" "Utility"
+			(at 20.32 32.3084 0)
+			(effects
+				(font
+					(size 5.27 5.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 20.32 95.8346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Test_dev1"
+				(path "/859665d1-c594-4595-9a20-76ec6fa5a181"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
